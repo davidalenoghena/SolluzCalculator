@@ -2,20 +2,21 @@
   "meta": {
     "version": 1,
     "revision": "2026-11-04",
-    "label": "Initial default configuration – ILLUSTRATIVE placeholder products and prices. Replace with verified Solluz Synergy data before going live."
+    "label": "Initial default configuration – ILLUSTRATIVE placeholder products and prices. Replace with verified Solluz Synergy data before going live.",
+    "exportedAt": "2026-12-24T07:49:15.814Z"
   },
   "currency": "NGN",
   "company": {
-    "name": "Solluz Synergy",
+    "name": "Solluz Synergy Servces Limited",
     "tagline": "Clean, reliable solar power for homes and businesses across Nigeria.",
-    "email": "info@solluzsynergy.example",
-    "phone": "+234 800 000 0000",
-    "whatsapp": "2348000000000",
-    "address": "[Placeholder address] 12 Example Crescent, Lekki Phase 1, Lagos, Nigeria",
+    "email": "solluzsynergy@gmail.com",
+    "phone": "+234 8107295122, +234 8107986162",
+    "whatsapp": "234 8107295122",
+    "address": "Opposite new Tunga primaMinna, Niger state, Crescent, Lekki Phase 1, Lagos, Nigeria",
     "businessHours": "Mon – Fri: 8:00am – 6:00pm · Sat: 9:00am – 2:00pm",
     "social": {
       "facebook": "https://facebook.com/",
-      "instagram": "https://instagram.com/",
+      "instagram": "https://www.instagram.com/solluzsynergy?dlrf=ZGh6OHliNWdkOWV4",
       "x": "https://x.com/",
       "linkedin": "https://linkedin.com/"
     }
@@ -35,10 +36,22 @@
       "mission": "[Placeholder] To make clean, dependable and affordable power accessible to every home and business we serve.",
       "vision": "[Placeholder] To be Nigeria's most trusted partner for renewable energy and energy independence.",
       "values": [
-        { "title": "Integrity", "description": "Honest assessments, transparent pricing and no overselling." },
-        { "title": "Quality", "description": "Carefully selected components and installation to recognised standards." },
-        { "title": "Reliability", "description": "Systems designed for real-world loads, weather and grid conditions." },
-        { "title": "Customer focus", "description": "Clear communication and responsive support long after installation." }
+        {
+          "title": "Integrity",
+          "description": "Honest assessments, transparent pricing and no overselling."
+        },
+        {
+          "title": "Quality",
+          "description": "Carefully selected components and installation to recognised standards."
+        },
+        {
+          "title": "Reliability",
+          "description": "Systems designed for real-world loads, weather and grid conditions."
+        },
+        {
+          "title": "Customer focus",
+          "description": "Clear communication and responsive support long after installation."
+        }
       ],
       "capabilities": [
         "Site surveys and detailed load assessments",
@@ -50,10 +63,22 @@
       ]
     },
     "whyChooseUs": [
-      { "title": "Correctly sized systems", "description": "We size inverters, batteries and panels from your real appliance usage – not guesswork." },
-      { "title": "Transparent Naira pricing", "description": "Itemised estimates so you know exactly what you are paying for." },
-      { "title": "Experienced installers", "description": "Trained technicians, neat installations and proper protection and earthing." },
-      { "title": "After-sales support", "description": "Maintenance plans, monitoring and fast response when you need help." }
+      {
+        "title": "Correctly sized systems",
+        "description": "We size inverters, batteries and panels from your real appliance usage – not guesswork."
+      },
+      {
+        "title": "Transparent Naira pricing",
+        "description": "Itemised estimates so you know exactly what you are paying for."
+      },
+      {
+        "title": "Experienced installers",
+        "description": "Trained technicians, neat installations and proper protection and earthing."
+      },
+      {
+        "title": "After-sales support",
+        "description": "Maintenance plans, monitoring and fast response when you need help."
+      }
     ],
     "services": [
       {
@@ -61,42 +86,66 @@
         "title": "Residential Solar Installations",
         "icon": "home",
         "summary": "Quiet, clean backup power for homes and apartments – from essential loads to whole-house systems.",
-        "features": ["Whole-home and essential-load designs", "Hybrid systems that work with grid supply", "Neat roof-top installations"]
+        "features": [
+          "Whole-home and essential-load designs",
+          "Hybrid systems that work with grid supply",
+          "Neat roof-top installations"
+        ]
       },
       {
         "id": "commercial",
         "title": "Commercial Solar Installations",
         "icon": "building",
         "summary": "Reduce diesel spend and downtime for offices, shops, schools, clinics and hotels.",
-        "features": ["Load profiling and energy audits", "Scalable, parallel inverter systems", "Return-on-investment analysis"]
+        "features": [
+          "Load profiling and energy audits",
+          "Scalable, parallel inverter systems",
+          "Return-on-investment analysis"
+        ]
       },
       {
         "id": "industrial",
         "title": "Industrial Solar Solutions",
         "icon": "factory",
         "summary": "Large-scale PV and storage engineered for factories, warehouses and agro-processing sites.",
-        "features": ["Ground-mount and large roof arrays", "Generator and grid integration", "Detailed engineering and project management"]
+        "features": [
+          "Ground-mount and large roof arrays",
+          "Generator and grid integration",
+          "Detailed engineering and project management"
+        ]
       },
       {
         "id": "inverters",
         "title": "Solar Inverter Systems",
         "icon": "zap",
         "summary": "Pure sine-wave hybrid and off-grid inverters matched to your load and surge requirements.",
-        "features": ["Hybrid, off-grid and grid-tied options", "Built-in MPPT solar charging", "Upgrades of existing inverter systems"]
+        "features": [
+          "Hybrid, off-grid and grid-tied options",
+          "Built-in MPPT solar charging",
+          "Upgrades of existing inverter systems"
+        ]
       },
       {
         "id": "batteries",
         "title": "Battery Storage Solutions",
         "icon": "battery",
         "summary": "Lithium (LiFePO4) and lead-acid storage sized for the backup hours you need.",
-        "features": ["Long-life lithium battery banks", "Expandable storage", "Battery health checks and replacements"]
+        "features": [
+          "Long-life lithium battery banks",
+          "Expandable storage",
+          "Battery health checks and replacements"
+        ]
       },
       {
         "id": "maintenance",
         "title": "Maintenance & Support",
         "icon": "wrench",
         "summary": "Keep your system performing at its best with inspections, cleaning and fast repairs.",
-        "features": ["Scheduled maintenance plans", "Panel cleaning and inspections", "Troubleshooting and repairs"]
+        "features": [
+          "Scheduled maintenance plans",
+          "Panel cleaning and inspections",
+          "Troubleshooting and repairs"
+        ]
       }
     ],
     "projects": [
@@ -106,7 +155,9 @@
         "description": "Hybrid solar system for a family home powering lighting, fans, refrigerator, TVs and a 1HP air conditioner with overnight backup.",
         "location": "Lekki, Lagos",
         "category": "Residential",
-        "images": ["/images/projects/residential.svg"],
+        "images": [
+          "/images/projects/residential.svg"
+        ],
         "completionDate": "2026-03-15",
         "systemSize": "5 kVA · 10 kWh lithium · 4.4 kWp"
       },
@@ -116,7 +167,9 @@
         "description": "Solar and storage system for a 25-person office, eliminating daily generator use during working hours.",
         "location": "Wuse II, Abuja",
         "category": "Commercial",
-        "images": ["/images/projects/commercial.svg"],
+        "images": [
+          "/images/projects/commercial.svg"
+        ],
         "completionDate": "2026-01-28",
         "systemSize": "10 kVA · 20 kWh lithium · 8.8 kWp"
       },
@@ -126,7 +179,9 @@
         "description": "Ground-mounted PV array with parallel inverters supporting milling and cold-room equipment.",
         "location": "Ibadan, Oyo",
         "category": "Industrial",
-        "images": ["/images/projects/industrial.svg"],
+        "images": [
+          "/images/projects/industrial.svg"
+        ],
         "completionDate": "2025-11-10",
         "systemSize": "40 kVA · 60 kWh lithium · 33 kWp"
       },
@@ -136,7 +191,9 @@
         "description": "Reliable power for vaccine refrigeration, lighting and diagnostic equipment at a community clinic.",
         "location": "Port Harcourt, Rivers",
         "category": "Commercial",
-        "images": ["/images/projects/commercial.svg"],
+        "images": [
+          "/images/projects/commercial.svg"
+        ],
         "completionDate": "2025-09-02",
         "systemSize": "5 kVA · 15 kWh lithium · 5.5 kWp"
       }
@@ -162,231 +219,1233 @@
       }
     ]
   },
-  "applianceCategories": ["Lighting", "Cooling", "Entertainment", "Kitchen", "Office & IT", "Laundry & Cleaning", "Water & Pumps", "Other"],
+  "applianceCategories": [
+    "Lighting",
+    "Cooling",
+    "Entertainment",
+    "Kitchen",
+    "Office & IT",
+    "Laundry & Cleaning",
+    "Water & Pumps",
+    "Other"
+  ],
   "appliances": [
-    { "id": "led-bulb", "name": "LED Bulb", "category": "Lighting", "defaultWattage": 10, "defaultHours": 6, "surgeFactor": 1, "isActive": true },
-    { "id": "standing-fan", "name": "Standing Fan", "category": "Cooling", "defaultWattage": 75, "defaultHours": 8, "surgeFactor": 1.5, "isActive": true },
-    { "id": "ceiling-fan", "name": "Ceiling Fan", "category": "Cooling", "defaultWattage": 75, "defaultHours": 8, "surgeFactor": 1.5, "isActive": true },
-    { "id": "television", "name": "Television", "category": "Entertainment", "defaultWattage": 100, "defaultHours": 5, "surgeFactor": 1, "isActive": true },
-    { "id": "refrigerator", "name": "Refrigerator", "category": "Kitchen", "defaultWattage": 200, "defaultHours": 10, "surgeFactor": 3, "isActive": true },
-    { "id": "deep-freezer", "name": "Deep Freezer", "category": "Kitchen", "defaultWattage": 300, "defaultHours": 10, "surgeFactor": 3, "isActive": true },
-    { "id": "laptop", "name": "Laptop", "category": "Office & IT", "defaultWattage": 65, "defaultHours": 6, "surgeFactor": 1, "isActive": true },
-    { "id": "desktop-computer", "name": "Desktop Computer", "category": "Office & IT", "defaultWattage": 200, "defaultHours": 6, "surgeFactor": 1, "isActive": true },
-    { "id": "wifi-router", "name": "Wi-Fi Router", "category": "Office & IT", "defaultWattage": 15, "defaultHours": 24, "surgeFactor": 1, "isActive": true },
-    { "id": "phone-charger", "name": "Phone Charger", "category": "Office & IT", "defaultWattage": 10, "defaultHours": 3, "surgeFactor": 1, "isActive": true },
-    { "id": "washing-machine", "name": "Washing Machine", "category": "Laundry & Cleaning", "defaultWattage": 500, "defaultHours": 1, "surgeFactor": 2.5, "isActive": true },
-    { "id": "microwave", "name": "Microwave", "category": "Kitchen", "defaultWattage": 1200, "defaultHours": 0.5, "surgeFactor": 1.5, "isActive": true },
-    { "id": "electric-iron", "name": "Electric Iron", "category": "Laundry & Cleaning", "defaultWattage": 1000, "defaultHours": 0.5, "surgeFactor": 1, "isActive": true },
-    { "id": "water-pump", "name": "Water Pump", "category": "Water & Pumps", "defaultWattage": 750, "defaultHours": 1, "surgeFactor": 3, "isActive": true },
-    { "id": "air-conditioner", "name": "Air Conditioner", "category": "Cooling", "defaultWattage": 1500, "defaultHours": 6, "surgeFactor": 3, "isActive": true },
-    { "id": "electric-kettle", "name": "Electric Kettle", "category": "Kitchen", "defaultWattage": 1500, "defaultHours": 0.25, "surgeFactor": 1, "isActive": true },
-    { "id": "cctv-system", "name": "CCTV System (4 cameras)", "category": "Other", "defaultWattage": 40, "defaultHours": 24, "surgeFactor": 1, "isActive": true },
-    { "id": "sound-system", "name": "Home Sound System", "category": "Entertainment", "defaultWattage": 150, "defaultHours": 3, "surgeFactor": 1, "isActive": true }
+    {
+      "id": "led-bulb",
+      "name": "LED Bulb",
+      "category": "Lighting",
+      "defaultWattage": 10,
+      "defaultHours": 6,
+      "surgeFactor": 1,
+      "isActive": true
+    },
+    {
+      "id": "standing-fan",
+      "name": "Standing Fan",
+      "category": "Cooling",
+      "defaultWattage": 75,
+      "defaultHours": 8,
+      "surgeFactor": 1.5,
+      "isActive": true
+    },
+    {
+      "id": "ceiling-fan",
+      "name": "Ceiling Fan",
+      "category": "Cooling",
+      "defaultWattage": 75,
+      "defaultHours": 8,
+      "surgeFactor": 1.5,
+      "isActive": true
+    },
+    {
+      "id": "television",
+      "name": "Television",
+      "category": "Entertainment",
+      "defaultWattage": 100,
+      "defaultHours": 5,
+      "surgeFactor": 1,
+      "isActive": true
+    },
+    {
+      "id": "refrigerator",
+      "name": "Refrigerator",
+      "category": "Kitchen",
+      "defaultWattage": 200,
+      "defaultHours": 10,
+      "surgeFactor": 3,
+      "isActive": true
+    },
+    {
+      "id": "deep-freezer",
+      "name": "Deep Freezer",
+      "category": "Kitchen",
+      "defaultWattage": 300,
+      "defaultHours": 10,
+      "surgeFactor": 3,
+      "isActive": true
+    },
+    {
+      "id": "laptop",
+      "name": "Laptop",
+      "category": "Office & IT",
+      "defaultWattage": 65,
+      "defaultHours": 6,
+      "surgeFactor": 1,
+      "isActive": true
+    },
+    {
+      "id": "desktop-computer",
+      "name": "Desktop Computer",
+      "category": "Office & IT",
+      "defaultWattage": 200,
+      "defaultHours": 6,
+      "surgeFactor": 1,
+      "isActive": true
+    },
+    {
+      "id": "wifi-router",
+      "name": "Wi-Fi Router",
+      "category": "Office & IT",
+      "defaultWattage": 15,
+      "defaultHours": 24,
+      "surgeFactor": 1,
+      "isActive": true
+    },
+    {
+      "id": "phone-charger",
+      "name": "Phone Charger",
+      "category": "Office & IT",
+      "defaultWattage": 10,
+      "defaultHours": 3,
+      "surgeFactor": 1,
+      "isActive": true
+    },
+    {
+      "id": "washing-machine",
+      "name": "Washing Machine",
+      "category": "Laundry & Cleaning",
+      "defaultWattage": 500,
+      "defaultHours": 1,
+      "surgeFactor": 2.5,
+      "isActive": true
+    },
+    {
+      "id": "microwave",
+      "name": "Microwave",
+      "category": "Kitchen",
+      "defaultWattage": 1200,
+      "defaultHours": 0.5,
+      "surgeFactor": 1.5,
+      "isActive": true
+    },
+    {
+      "id": "electric-iron",
+      "name": "Electric Iron",
+      "category": "Laundry & Cleaning",
+      "defaultWattage": 1000,
+      "defaultHours": 0.5,
+      "surgeFactor": 1,
+      "isActive": true
+    },
+    {
+      "id": "water-pump",
+      "name": "Water Pump",
+      "category": "Water & Pumps",
+      "defaultWattage": 750,
+      "defaultHours": 1,
+      "surgeFactor": 3,
+      "isActive": true
+    },
+    {
+      "id": "air-conditioner",
+      "name": "Air Conditioner",
+      "category": "Cooling",
+      "defaultWattage": 1500,
+      "defaultHours": 6,
+      "surgeFactor": 3,
+      "isActive": true
+    },
+    {
+      "id": "electric-kettle",
+      "name": "Electric Kettle",
+      "category": "Kitchen",
+      "defaultWattage": 1500,
+      "defaultHours": 0.25,
+      "surgeFactor": 1,
+      "isActive": true
+    },
+    {
+      "id": "cctv-system",
+      "name": "CCTV System (4 cameras)",
+      "category": "Other",
+      "defaultWattage": 40,
+      "defaultHours": 24,
+      "surgeFactor": 1,
+      "isActive": true
+    },
+    {
+      "id": "sound-system",
+      "name": "Home Sound System",
+      "category": "Entertainment",
+      "defaultWattage": 150,
+      "defaultHours": 3,
+      "surgeFactor": 1,
+      "isActive": true
+    }
   ],
   "products": [
     {
-      "id": "panel-450w-mono", "category": "solar-panel", "name": "450W Mono PERC Solar Panel", "brand": "Placeholder Brand A", "model": "PA-450M",
-      "unitPrice": 118000, "isActive": true, "capacity": 450,
+      "id": "panel-450w-mono",
+      "category": "solar-panel",
+      "name": "450W Mono PERC Solar Panel",
+      "brand": "Placeholder Brand A",
+      "model": "PA-450M",
+      "unitPrice": 98000,
+      "isActive": true,
+      "capacity": 450,
       "description": "Illustrative product and price. Monocrystalline PERC module suitable for residential roofs.",
-      "specifications": [{ "label": "Cell type", "value": "Monocrystalline PERC" }, { "label": "Efficiency", "value": "20.7%" }, { "label": "Warranty", "value": "12-year product / 25-year performance" }]
+      "specifications": [
+        {
+          "label": "Cell type",
+          "value": "Monocrystalline PERC"
+        },
+        {
+          "label": "Efficiency",
+          "value": "20.7%"
+        },
+        {
+          "label": "Warranty",
+          "value": "12-year product / 25-year performance"
+        }
+      ]
     },
     {
-      "id": "panel-500w-mono", "category": "solar-panel", "name": "500W Mono Half-Cut Solar Panel", "brand": "Placeholder Brand A", "model": "PA-500MH",
-      "unitPrice": 135000, "isActive": true, "capacity": 500,
+      "id": "panel-500w-mono",
+      "category": "solar-panel",
+      "name": "500W Mono Half-Cut Solar Panel",
+      "brand": "Placeholder Brand A",
+      "model": "PA-500MH",
+      "unitPrice": 115000,
+      "isActive": true,
+      "capacity": 500,
       "description": "Illustrative product and price. Half-cut cell module with improved shade tolerance.",
-      "specifications": [{ "label": "Cell type", "value": "Mono half-cut" }, { "label": "Efficiency", "value": "21.1%" }, { "label": "Warranty", "value": "12-year product / 25-year performance" }]
+      "specifications": [
+        {
+          "label": "Cell type",
+          "value": "Mono half-cut"
+        },
+        {
+          "label": "Efficiency",
+          "value": "21.1%"
+        },
+        {
+          "label": "Warranty",
+          "value": "12-year product / 25-year performance"
+        }
+      ]
     },
     {
-      "id": "panel-550w-mono", "category": "solar-panel", "name": "550W Mono Half-Cut Solar Panel", "brand": "Placeholder Brand B", "model": "PB-550",
-      "unitPrice": 148000, "isActive": true, "capacity": 550,
+      "id": "panel-550w-mono",
+      "category": "solar-panel",
+      "name": "550W Mono Half-Cut Solar Panel",
+      "brand": "Placeholder Brand B",
+      "model": "PB-550",
+      "unitPrice": 130000,
+      "isActive": true,
+      "capacity": 550,
       "description": "Illustrative product and price. High-output module for larger arrays.",
-      "specifications": [{ "label": "Cell type", "value": "Mono half-cut" }, { "label": "Efficiency", "value": "21.3%" }, { "label": "Warranty", "value": "12-year product / 25-year performance" }]
+      "specifications": [
+        {
+          "label": "Cell type",
+          "value": "Mono half-cut"
+        },
+        {
+          "label": "Efficiency",
+          "value": "21.3%"
+        },
+        {
+          "label": "Warranty",
+          "value": "12-year product / 25-year performance"
+        }
+      ]
     },
     {
-      "id": "panel-600w-bifacial", "category": "solar-panel", "name": "600W Bifacial Solar Panel", "brand": "Placeholder Brand B", "model": "PB-600BF",
-      "unitPrice": 172000, "isActive": true, "capacity": 600,
+      "id": "panel-600w-bifacial",
+      "category": "solar-panel",
+      "name": "625W Bifacial Solar Panel",
+      "brand": "JINKO",
+      "model": "TN-625-79.BG",
+      "unitPrice": 138000,
+      "isActive": true,
+      "capacity": 625,
       "description": "Illustrative product and price. Bifacial module ideal for ground-mounted commercial arrays.",
-      "specifications": [{ "label": "Cell type", "value": "N-type bifacial" }, { "label": "Efficiency", "value": "22.0%" }, { "label": "Warranty", "value": "15-year product / 30-year performance" }]
+      "specifications": [
+        {
+          "label": "Cell type",
+          "value": "N-type bifacial"
+        },
+        {
+          "label": "Efficiency",
+          "value": "22.0%"
+        },
+        {
+          "label": "Warranty",
+          "value": "15-year product / 30-year performance"
+        }
+      ]
     },
     {
-      "id": "inv-1.5kva-12v", "category": "inverter", "name": "1.5 kVA Hybrid Inverter (12V)", "brand": "Placeholder Power", "model": "PP-HY1512",
-      "unitPrice": 245000, "isActive": true, "capacity": 1500, "supportedSystemTypes": ["hybrid", "off-grid"], "systemVoltage": 12,
-      "surgeRatio": 2, "hasBuiltInMppt": true, "maxPvInputW": 1200, "parallelCapable": false,
+      "id": "inv-1.5kva-12v",
+      "category": "inverter",
+      "name": "1.5 kVA Inverter (12V)",
+      "brand": "Placeholder Power",
+      "model": "PP-HY1512",
+      "unitPrice": 245000,
+      "isActive": true,
+      "capacity": 1500,
+      "supportedSystemTypes": [
+        "hybrid",
+        "off-grid",
+        "grid-tied"
+      ],
+      "systemVoltage": 12,
+      "surgeRatio": 2,
+      "hasBuiltInMppt": false,
+      "maxPvInputW": 1200,
+      "parallelCapable": false,
       "description": "Illustrative product and price. Compact pure sine-wave hybrid inverter for small homes and shops.",
-      "specifications": [{ "label": "Output", "value": "Pure sine wave, 230V AC" }, { "label": "Built-in MPPT", "value": "Yes – up to 1,200W PV" }, { "label": "Warranty", "value": "2 years" }]
+      "specifications": [
+        {
+          "label": "Output",
+          "value": "Pure sine wave, 230V AC"
+        },
+        {
+          "label": "Built-in MPPT",
+          "value": "Yes – up to 1,200W PV"
+        },
+        {
+          "label": "Warranty",
+          "value": "2 years"
+        }
+      ]
     },
     {
-      "id": "inv-3.5kva-24v", "category": "inverter", "name": "3.5 kVA Hybrid Inverter (24V)", "brand": "Placeholder Power", "model": "PP-HY3524",
-      "unitPrice": 520000, "isActive": true, "capacity": 3500, "supportedSystemTypes": ["hybrid", "off-grid"], "systemVoltage": 24,
-      "surgeRatio": 2, "hasBuiltInMppt": true, "maxPvInputW": 4000, "parallelCapable": false,
+      "id": "inv-3.5kva-24v",
+      "category": "inverter",
+      "name": "3.5 kVA Hybrid Inverter (24V)",
+      "brand": "Placeholder Power",
+      "model": "PP-HY3524",
+      "unitPrice": 520000,
+      "isActive": true,
+      "capacity": 3500,
+      "supportedSystemTypes": [
+        "hybrid",
+        "off-grid",
+        "grid-tied"
+      ],
+      "systemVoltage": 24,
+      "surgeRatio": 2,
+      "hasBuiltInMppt": true,
+      "maxPvInputW": 4000,
+      "parallelCapable": false,
       "description": "Illustrative product and price. Popular hybrid inverter for medium-sized homes.",
-      "specifications": [{ "label": "Output", "value": "Pure sine wave, 230V AC" }, { "label": "Built-in MPPT", "value": "Yes – up to 4,000W PV" }, { "label": "Warranty", "value": "2 years" }]
+      "specifications": [
+        {
+          "label": "Output",
+          "value": "Pure sine wave, 230V AC"
+        },
+        {
+          "label": "Built-in MPPT",
+          "value": "Yes – up to 4,000W PV"
+        },
+        {
+          "label": "Warranty",
+          "value": "2 years"
+        }
+      ]
     },
     {
-      "id": "inv-5kva-48v", "category": "inverter", "name": "5 kVA Hybrid Inverter (48V)", "brand": "Placeholder Power", "model": "PP-HY5048",
-      "unitPrice": 780000, "isActive": true, "capacity": 5000, "supportedSystemTypes": ["hybrid", "off-grid"], "systemVoltage": 48,
-      "surgeRatio": 2, "hasBuiltInMppt": true, "maxPvInputW": 6000, "parallelCapable": true,
+      "id": "inv-5kva-48v",
+      "category": "inverter",
+      "name": "5 kVA Inverter (48V)",
+      "brand": "Placeholder Power",
+      "model": "PP-HY5048",
+      "unitPrice": 780000,
+      "isActive": true,
+      "capacity": 5000,
+      "supportedSystemTypes": [
+        "hybrid",
+        "off-grid",
+        "grid-tied"
+      ],
+      "systemVoltage": 48,
+      "surgeRatio": 2,
+      "hasBuiltInMppt": true,
+      "maxPvInputW": 6000,
+      "parallelCapable": true,
       "description": "Illustrative product and price. Parallel-capable hybrid inverter for large homes and small offices.",
-      "specifications": [{ "label": "Output", "value": "Pure sine wave, 230V AC" }, { "label": "Built-in MPPT", "value": "Yes – up to 6,000W PV" }, { "label": "Parallel", "value": "Up to 6 units" }, { "label": "Warranty", "value": "3 years" }]
+      "specifications": [
+        {
+          "label": "Output",
+          "value": "Pure sine wave, 230V AC"
+        },
+        {
+          "label": "Built-in MPPT",
+          "value": "Yes – up to 6,000W PV"
+        },
+        {
+          "label": "Parallel",
+          "value": "Up to 6 units"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years"
+        }
+      ]
     },
     {
-      "id": "inv-10kva-48v", "category": "inverter", "name": "10 kVA Hybrid Inverter (48V)", "brand": "Placeholder Power", "model": "PP-HY10048",
-      "unitPrice": 1650000, "isActive": true, "capacity": 10000, "supportedSystemTypes": ["hybrid", "off-grid"], "systemVoltage": 48,
-      "surgeRatio": 2, "hasBuiltInMppt": true, "maxPvInputW": 11000, "parallelCapable": true,
+      "id": "inv-10kva-48v",
+      "category": "inverter",
+      "name": "10 kVA Inverter (48V)",
+      "brand": "Placeholder Power",
+      "model": "PP-HY10048",
+      "unitPrice": 1650000,
+      "isActive": true,
+      "capacity": 10000,
+      "supportedSystemTypes": [
+        "hybrid",
+        "off-grid",
+        "grid-tied"
+      ],
+      "systemVoltage": 48,
+      "surgeRatio": 2,
+      "hasBuiltInMppt": true,
+      "maxPvInputW": 11000,
+      "parallelCapable": true,
       "description": "Illustrative product and price. High-capacity hybrid inverter for commercial loads.",
-      "specifications": [{ "label": "Output", "value": "Pure sine wave, 230V AC" }, { "label": "Built-in MPPT", "value": "Dual MPPT – up to 11,000W PV" }, { "label": "Parallel", "value": "Up to 6 units" }, { "label": "Warranty", "value": "3 years" }]
+      "specifications": [
+        {
+          "label": "Output",
+          "value": "Pure sine wave, 230V AC"
+        },
+        {
+          "label": "Built-in MPPT",
+          "value": "Dual MPPT – up to 11,000W PV"
+        },
+        {
+          "label": "Parallel",
+          "value": "Up to 6 units"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years"
+        }
+      ]
     },
     {
-      "id": "inv-3kva-offgrid-24v", "category": "inverter", "name": "3 kVA Off-Grid Inverter (24V, no MPPT)", "brand": "Placeholder Volt", "model": "PV-OG3024",
-      "unitPrice": 350000, "isActive": true, "capacity": 3000, "supportedSystemTypes": ["off-grid"], "systemVoltage": 24,
-      "surgeRatio": 2.5, "hasBuiltInMppt": false, "maxPvInputW": 0, "parallelCapable": false,
+      "id": "inv-3kva-offgrid-24v",
+      "category": "inverter",
+      "name": "3 kVA Inverter (24V)",
+      "brand": "Placeholder Volt",
+      "model": "PV-OG3024",
+      "unitPrice": 350000,
+      "isActive": true,
+      "capacity": 3000,
+      "supportedSystemTypes": [
+        "off-grid",
+        "hybrid",
+        "grid-tied"
+      ],
+      "systemVoltage": 24,
+      "surgeRatio": 2.5,
+      "hasBuiltInMppt": false,
+      "maxPvInputW": 0,
+      "parallelCapable": false,
       "description": "Illustrative product and price. Low-frequency off-grid inverter with high surge capacity. Requires a separate solar charge controller.",
-      "specifications": [{ "label": "Output", "value": "Pure sine wave, 230V AC" }, { "label": "Topology", "value": "Low-frequency transformer" }, { "label": "Warranty", "value": "2 years" }]
+      "specifications": [
+        {
+          "label": "Output",
+          "value": "Pure sine wave, 230V AC"
+        },
+        {
+          "label": "Topology",
+          "value": "Low-frequency transformer"
+        },
+        {
+          "label": "Warranty",
+          "value": "2 years"
+        }
+      ]
     },
     {
-      "id": "inv-5kw-gridtie", "category": "inverter", "name": "5 kW Grid-Tied Inverter", "brand": "Placeholder Grid", "model": "PG-GT5000",
-      "unitPrice": 650000, "isActive": true, "capacity": 5000, "supportedSystemTypes": ["grid-tied"],
-      "surgeRatio": 1.5, "hasBuiltInMppt": true, "maxPvInputW": 7500, "parallelCapable": true,
-      "description": "Illustrative product and price. String inverter that feeds solar power directly to your loads alongside grid supply (no battery backup).",
-      "specifications": [{ "label": "MPPT", "value": "2 trackers – up to 7,500W PV" }, { "label": "Battery", "value": "Not supported" }, { "label": "Warranty", "value": "5 years" }]
-    },
-    {
-      "id": "inv-10kw-gridtie", "category": "inverter", "name": "10 kW Grid-Tied Inverter", "brand": "Placeholder Grid", "model": "PG-GT10000",
-      "unitPrice": 1150000, "isActive": true, "capacity": 10000, "supportedSystemTypes": ["grid-tied"],
-      "surgeRatio": 1.5, "hasBuiltInMppt": true, "maxPvInputW": 15000, "parallelCapable": true,
+      "id": "inv-10kw-gridtie",
+      "category": "inverter",
+      "name": "1kVA Inverter(12V)",
+      "brand": "Placeholder Grid",
+      "model": "PG-GT10000",
+      "unitPrice": 40000,
+      "isActive": true,
+      "capacity": 1000,
+      "supportedSystemTypes": [
+        "grid-tied",
+        "off-grid",
+        "hybrid"
+      ],
+      "surgeRatio": 1.5,
+      "hasBuiltInMppt": false,
+      "maxPvInputW": 1000,
+      "parallelCapable": false,
       "description": "Illustrative product and price. Three-phase capable grid-tied inverter for commercial roofs.",
-      "specifications": [{ "label": "MPPT", "value": "2 trackers – up to 15,000W PV" }, { "label": "Battery", "value": "Not supported" }, { "label": "Warranty", "value": "5 years" }]
+      "specifications": [
+        {
+          "label": "Battery",
+          "value": " supported"
+        }
+      ]
     },
     {
-      "id": "bat-12v-200ah-tubular", "category": "battery", "name": "12V 200Ah Tubular Battery", "brand": "Placeholder Cell", "model": "PC-T12200",
-      "unitPrice": 280000, "isActive": true, "capacity": 2400, "chemistry": "lead-acid", "systemVoltage": 12,
+      "id": "bat-12v-200ah-tubular",
+      "category": "battery",
+      "name": "12V 200Ah Tubular Battery",
+      "brand": "Placeholder Cell",
+      "model": "PC-T12200",
+      "unitPrice": 280000,
+      "isActive": true,
+      "capacity": 2400,
+      "chemistry": "lead-acid",
+      "systemVoltage": 12,
       "description": "Illustrative product and price. Deep-cycle tubular lead-acid battery (2.4 kWh nominal).",
-      "specifications": [{ "label": "Nominal energy", "value": "2.4 kWh" }, { "label": "Cycle life", "value": "~1,200 cycles @ 50% DoD" }, { "label": "Warranty", "value": "1 year" }]
+      "specifications": [
+        {
+          "label": "Nominal energy",
+          "value": "2.4 kWh"
+        },
+        {
+          "label": "Cycle life",
+          "value": "~1,200 cycles @ 50% DoD"
+        },
+        {
+          "label": "Warranty",
+          "value": "1 year"
+        }
+      ]
     },
     {
-      "id": "bat-12v-220ah-gel", "category": "battery", "name": "12V 220Ah Gel Battery", "brand": "Placeholder Cell", "model": "PC-G12220",
-      "unitPrice": 330000, "isActive": true, "capacity": 2640, "chemistry": "gel", "systemVoltage": 12,
+      "id": "bat-12v-220ah-gel",
+      "category": "battery",
+      "name": "12V 220Ah Gel Battery",
+      "brand": "Placeholder Cell",
+      "model": "PC-G12220",
+      "unitPrice": 330000,
+      "isActive": true,
+      "capacity": 2640,
+      "chemistry": "gel",
+      "systemVoltage": 12,
       "description": "Illustrative product and price. Maintenance-free sealed gel battery (2.64 kWh nominal).",
-      "specifications": [{ "label": "Nominal energy", "value": "2.64 kWh" }, { "label": "Cycle life", "value": "~1,500 cycles @ 50% DoD" }, { "label": "Warranty", "value": "1 year" }]
+      "specifications": [
+        {
+          "label": "Nominal energy",
+          "value": "2.64 kWh"
+        },
+        {
+          "label": "Cycle life",
+          "value": "~1,500 cycles @ 50% DoD"
+        },
+        {
+          "label": "Warranty",
+          "value": "1 year"
+        }
+      ]
     },
     {
-      "id": "bat-12v-200ah-lfp", "category": "battery", "name": "12.8V 200Ah Lithium (LiFePO4) Battery", "brand": "Placeholder Lithium", "model": "PL-12200",
-      "unitPrice": 600000, "isActive": true, "capacity": 2560, "chemistry": "lithium", "systemVoltage": 12,
-      "description": "Illustrative product and price. Compact lithium battery for small 12V systems (2.56 kWh).",
-      "specifications": [{ "label": "Nominal energy", "value": "2.56 kWh" }, { "label": "Cycle life", "value": "~6,000 cycles @ 80% DoD" }, { "label": "BMS", "value": "Built-in" }, { "label": "Warranty", "value": "5 years" }]
+      "id": "bat-12v-200ah-lfp",
+      "category": "battery",
+      "name": "12V 230Ah Genus Tubular Battery",
+      "brand": "Genus Battery",
+      "model": "PL-12200",
+      "unitPrice": 350000,
+      "isActive": true,
+      "capacity": 2760,
+      "chemistry": "lead-acid",
+      "systemVoltage": 12,
+      "description": "Illustrative product and price. Compact lithium battery for small 12V systems (2.76 kWh).",
+      "specifications": [
+        {
+          "label": "Nominal energy",
+          "value": "2.76 kWh"
+        },
+        {
+          "label": "Cycle life",
+          "value": "~6,000 cycles @ 60% DoD"
+        },
+        {
+          "label": "Warranty",
+          "value": "5 years"
+        }
+      ]
     },
     {
-      "id": "bat-24v-100ah-lfp", "category": "battery", "name": "25.6V 100Ah Lithium (LiFePO4) Battery", "brand": "Placeholder Lithium", "model": "PL-24100",
-      "unitPrice": 650000, "isActive": true, "capacity": 2560, "chemistry": "lithium", "systemVoltage": 24,
+      "id": "bat-24v-100ah-lfp",
+      "category": "battery",
+      "name": "17.5Kwh Lithium (48V) Battery",
+      "brand": "Placeholder Lithium",
+      "model": "PL-24100",
+      "unitPrice": 3200000,
+      "isActive": true,
+      "capacity": 17500,
+      "chemistry": "lithium",
+      "systemVoltage": 51.2,
       "description": "Illustrative product and price. Lithium battery for 24V systems (2.56 kWh).",
-      "specifications": [{ "label": "Nominal energy", "value": "2.56 kWh" }, { "label": "Cycle life", "value": "~6,000 cycles @ 80% DoD" }, { "label": "BMS", "value": "Built-in" }, { "label": "Warranty", "value": "5 years" }]
+      "specifications": [
+        {
+          "label": "Cycle life",
+          "value": "~6,000 cycles @ 80% DoD"
+        },
+        {
+          "label": "BMS",
+          "value": "Built-in"
+        },
+        {
+          "label": "Warranty",
+          "value": "5 years"
+        }
+      ]
     },
     {
-      "id": "bat-48v-5kwh-lfp", "category": "battery", "name": "5 kWh Lithium Battery (48V)", "brand": "Placeholder Lithium", "model": "PL-48100",
-      "unitPrice": 1100000, "isActive": true, "capacity": 5120, "chemistry": "lithium", "systemVoltage": 48,
+      "id": "bat-48v-5kwh-lfp",
+      "category": "battery",
+      "name": "5 kWh Lithium Battery (48V)",
+      "brand": "Placeholder Lithium",
+      "model": "PL-48100",
+      "unitPrice": 1100000,
+      "isActive": true,
+      "capacity": 5120,
+      "chemistry": "lithium",
+      "systemVoltage": 48,
       "description": "Illustrative product and price. 51.2V 100Ah wall/rack-mount lithium battery.",
-      "specifications": [{ "label": "Nominal energy", "value": "5.12 kWh" }, { "label": "Cycle life", "value": "~6,000 cycles @ 80% DoD" }, { "label": "BMS", "value": "Built-in, CAN/RS485" }, { "label": "Warranty", "value": "5 years" }]
+      "specifications": [
+        {
+          "label": "Nominal energy",
+          "value": "5.12 kWh"
+        },
+        {
+          "label": "Cycle life",
+          "value": "~6,000 cycles @ 80% DoD"
+        },
+        {
+          "label": "BMS",
+          "value": "Built-in, CAN/RS485"
+        },
+        {
+          "label": "Warranty",
+          "value": "5 years"
+        }
+      ]
     },
     {
-      "id": "bat-48v-10kwh-lfp", "category": "battery", "name": "10 kWh Lithium Battery (48V)", "brand": "Placeholder Lithium", "model": "PL-48200",
-      "unitPrice": 2050000, "isActive": true, "capacity": 10240, "chemistry": "lithium", "systemVoltage": 48,
+      "id": "bat-48v-10kwh-lfp",
+      "category": "battery",
+      "name": "10 kWh Lithium Battery (48V)",
+      "brand": "Placeholder Lithium",
+      "model": "PL-48200",
+      "unitPrice": 1400000,
+      "isActive": true,
+      "capacity": 10240,
+      "chemistry": "lithium",
+      "systemVoltage": 48,
       "description": "Illustrative product and price. 51.2V 200Ah lithium battery for whole-home backup.",
-      "specifications": [{ "label": "Nominal energy", "value": "10.24 kWh" }, { "label": "Cycle life", "value": "~6,000 cycles @ 80% DoD" }, { "label": "BMS", "value": "Built-in, CAN/RS485" }, { "label": "Warranty", "value": "5 years" }]
+      "specifications": [
+        {
+          "label": "Nominal energy",
+          "value": "10.24 kWh"
+        },
+        {
+          "label": "Cycle life",
+          "value": "~6,000 cycles @ 80% DoD"
+        },
+        {
+          "label": "BMS",
+          "value": "Built-in, CAN/RS485"
+        },
+        {
+          "label": "Warranty",
+          "value": "5 years"
+        }
+      ]
     },
     {
-      "id": "bat-48v-15kwh-lfp", "category": "battery", "name": "15 kWh Lithium Battery (48V)", "brand": "Placeholder Lithium", "model": "PL-48300",
-      "unitPrice": 2950000, "isActive": true, "capacity": 15360, "chemistry": "lithium", "systemVoltage": 48,
+      "id": "bat-48v-15kwh-lfp",
+      "category": "battery",
+      "name": "15 kWh Lithium Battery (48V)",
+      "brand": "Placeholder Lithium",
+      "model": "PL-48300",
+      "unitPrice": 2350000,
+      "isActive": true,
+      "capacity": 15360,
+      "chemistry": "lithium",
+      "systemVoltage": 48,
       "description": "Illustrative product and price. 51.2V 300Ah high-capacity lithium battery.",
-      "specifications": [{ "label": "Nominal energy", "value": "15.36 kWh" }, { "label": "Cycle life", "value": "~6,000 cycles @ 80% DoD" }, { "label": "BMS", "value": "Built-in, CAN/RS485" }, { "label": "Warranty", "value": "5 years" }]
+      "specifications": [
+        {
+          "label": "Nominal energy",
+          "value": "15.36 kWh"
+        },
+        {
+          "label": "Cycle life",
+          "value": "~6,000 cycles @ 80% DoD"
+        },
+        {
+          "label": "BMS",
+          "value": "Built-in, CAN/RS485"
+        },
+        {
+          "label": "Warranty",
+          "value": "5 years"
+        }
+      ]
     },
     {
-      "id": "cc-60a-mppt", "category": "charge-controller", "name": "60A MPPT Charge Controller", "brand": "Placeholder Charge", "model": "PCH-60",
-      "unitPrice": 185000, "isActive": true, "capacity": 60, "supportedVoltages": [12, 24, 48],
+      "id": "cc-60a-mppt",
+      "category": "charge-controller",
+      "name": "60A MPPT Charge Controller",
+      "brand": "Placeholder Charge",
+      "model": "PCH-60",
+      "unitPrice": 185000,
+      "isActive": true,
+      "capacity": 60,
+      "supportedVoltages": [
+        12,
+        24,
+        48
+      ],
       "description": "Illustrative product and price. Required with inverters that have no built-in solar charger, or when the array exceeds the inverter's PV input.",
-      "specifications": [{ "label": "Max PV voltage", "value": "150V DC" }, { "label": "Battery voltage", "value": "12/24/48V auto" }]
+      "specifications": [
+        {
+          "label": "Max PV voltage",
+          "value": "150V DC"
+        },
+        {
+          "label": "Battery voltage",
+          "value": "12/24/48V auto"
+        }
+      ]
     },
     {
-      "id": "cc-100a-mppt", "category": "charge-controller", "name": "100A MPPT Charge Controller", "brand": "Placeholder Charge", "model": "PCH-100",
-      "unitPrice": 320000, "isActive": true, "capacity": 100, "supportedVoltages": [24, 48],
+      "id": "cc-100a-mppt",
+      "category": "charge-controller",
+      "name": "100A MPPT Charge Controller",
+      "brand": "Placeholder Charge",
+      "model": "PCH-100",
+      "unitPrice": 320000,
+      "isActive": true,
+      "capacity": 100,
+      "supportedVoltages": [
+        24,
+        48
+      ],
       "description": "Illustrative product and price. High-current MPPT controller for larger arrays.",
-      "specifications": [{ "label": "Max PV voltage", "value": "250V DC" }, { "label": "Battery voltage", "value": "24/48V auto" }]
+      "specifications": [
+        {
+          "label": "Max PV voltage",
+          "value": "250V DC"
+        },
+        {
+          "label": "Battery voltage",
+          "value": "24/48V auto"
+        }
+      ]
     },
     {
-      "id": "mount-roof-alu", "category": "mounting", "name": "Roof-top Aluminium Mounting (per panel)", "brand": "Placeholder Mount", "model": "PM-RT",
-      "unitPrice": 18000, "isActive": true, "quantityBasis": "per-panel", "quantityPerBasis": 1,
+      "id": "mount-roof-alu",
+      "category": "mounting",
+      "name": "Roof-top Aluminium Mounting (per panel)",
+      "brand": "Placeholder Mount",
+      "model": "PM-RT",
+      "unitPrice": 18000,
+      "isActive": true,
+      "quantityBasis": "per-panel",
+      "quantityPerBasis": 1,
       "description": "Illustrative price. Rails, clamps and roof hooks for one panel on pitched roofs.",
-      "specifications": [{ "label": "Material", "value": "Anodised aluminium" }]
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "Anodised aluminium"
+        }
+      ]
     },
     {
-      "id": "mount-ground-steel", "category": "mounting", "name": "Ground-mount Steel Structure (per panel)", "brand": "Placeholder Mount", "model": "PM-GM",
-      "unitPrice": 32000, "isActive": true, "quantityBasis": "per-panel", "quantityPerBasis": 1,
+      "id": "mount-ground-steel",
+      "category": "mounting",
+      "name": "Ground-mount Steel Structure (per panel)",
+      "brand": "Placeholder Mount",
+      "model": "PM-GM",
+      "unitPrice": 32000,
+      "isActive": true,
+      "quantityBasis": "per-panel",
+      "quantityPerBasis": 1,
       "description": "Illustrative price. Galvanised steel frame for ground-mounted arrays (per panel).",
-      "specifications": [{ "label": "Material", "value": "Hot-dip galvanised steel" }]
+      "specifications": [
+        {
+          "label": "Material",
+          "value": "Hot-dip galvanised steel"
+        }
+      ]
     },
     {
-      "id": "cable-standard", "category": "cabling", "name": "Standard Cabling & Wiring Kit (per kWp)", "brand": "Placeholder Cable", "model": "PCB-STD",
-      "unitPrice": 45000, "isActive": true, "quantityBasis": "per-kwp", "quantityPerBasis": 1,
+      "id": "cable-standard",
+      "category": "cabling",
+      "name": "Standard Cabling & Wiring Kit (per kWp)",
+      "brand": "Placeholder Cable",
+      "model": "PCB-STD",
+      "unitPrice": 45000,
+      "isActive": true,
+      "quantityBasis": "per-kwp",
+      "quantityPerBasis": 1,
       "description": "Illustrative price. Solar DC cable, MC4 connectors, battery and AC cabling, sized per kWp of PV.",
-      "specifications": [{ "label": "DC cable", "value": "4–6 mm² solar cable" }]
+      "specifications": [
+        {
+          "label": "DC cable",
+          "value": "4–6 mm² solar cable"
+        }
+      ]
     },
     {
-      "id": "cable-premium", "category": "cabling", "name": "Premium Tinned-Copper Cabling Kit (per kWp)", "brand": "Placeholder Cable", "model": "PCB-PRM",
-      "unitPrice": 65000, "isActive": true, "quantityBasis": "per-kwp", "quantityPerBasis": 1,
+      "id": "cable-premium",
+      "category": "cabling",
+      "name": "Premium Tinned-Copper Cabling Kit (per kWp)",
+      "brand": "Placeholder Cable",
+      "model": "PCB-PRM",
+      "unitPrice": 65000,
+      "isActive": true,
+      "quantityBasis": "per-kwp",
+      "quantityPerBasis": 1,
       "description": "Illustrative price. UV-resistant tinned-copper cabling with conduits and trunking.",
-      "specifications": [{ "label": "DC cable", "value": "6 mm² tinned copper" }]
+      "specifications": [
+        {
+          "label": "DC cable",
+          "value": "6 mm² tinned copper"
+        }
+      ]
     },
     {
-      "id": "protect-standard", "category": "protection", "name": "Standard Protection Kit (per inverter)", "brand": "Placeholder Safe", "model": "PS-STD",
-      "unitPrice": 95000, "isActive": true, "quantityBasis": "per-inverter", "quantityPerBasis": 1,
+      "id": "protect-standard",
+      "category": "protection",
+      "name": "Standard Protection Kit (per inverter)",
+      "brand": "Placeholder Safe",
+      "model": "PS-STD",
+      "unitPrice": 120000,
+      "isActive": true,
+      "quantityBasis": "per-inverter",
+      "quantityPerBasis": 1,
       "description": "Illustrative price. DC & AC breakers, fuses, surge protection devices and combiner box.",
-      "specifications": [{ "label": "Includes", "value": "Breakers, SPD, fuses, combiner" }]
+      "specifications": [
+        {
+          "label": "Includes",
+          "value": "Breakers, SPD, fuses, combiner"
+        }
+      ]
     },
     {
-      "id": "protect-premium", "category": "protection", "name": "Premium Protection & Earthing Kit (per inverter)", "brand": "Placeholder Safe", "model": "PS-PRM",
-      "unitPrice": 165000, "isActive": true, "quantityBasis": "per-inverter", "quantityPerBasis": 1,
+      "id": "protect-premium",
+      "category": "protection",
+      "name": "Premium Protection & Earthing Kit (per inverter)",
+      "brand": "Placeholder Safe",
+      "model": "PS-PRM",
+      "unitPrice": 600000,
+      "isActive": true,
+      "quantityBasis": "per-inverter",
+      "quantityPerBasis": 1,
       "description": "Illustrative price. Adds earthing system and lightning arrestor to the standard protection kit.",
-      "specifications": [{ "label": "Includes", "value": "Breakers, SPD, fuses, earthing, lightning arrestor" }]
+      "specifications": [
+        {
+          "label": "Includes",
+          "value": "Breakers, SPD, fuses, earthing, lightning arrestor"
+        }
+      ]
     },
     {
-      "id": "acc-changeover", "category": "accessory", "name": "Automatic Changeover Switch", "brand": "Placeholder Switch", "model": "PSW-ATS",
-      "unitPrice": 65000, "isActive": true, "quantityBasis": "fixed", "quantityPerBasis": 1, "isOptional": true, "defaultSelected": true,
+      "id": "acc-changeover",
+      "category": "accessory",
+      "name": "Automatic Changeover Switch",
+      "brand": "Placeholder Switch",
+      "model": "PSW-ATS",
+      "unitPrice": 65000,
+      "isActive": true,
+      "quantityBasis": "fixed",
+      "quantityPerBasis": 1,
+      "isOptional": true,
+      "defaultSelected": true,
       "description": "Illustrative price. Switches automatically between grid, generator and solar supply.",
-      "specifications": [{ "label": "Rating", "value": "63A" }]
+      "specifications": [
+        {
+          "label": "Rating",
+          "value": "63A"
+        }
+      ]
     },
     {
-      "id": "acc-wifi-monitor", "category": "accessory", "name": "Wi-Fi Monitoring Dongle", "brand": "Placeholder Power", "model": "PP-WIFI",
-      "unitPrice": 35000, "isActive": true, "quantityBasis": "per-inverter", "quantityPerBasis": 1, "isOptional": true, "defaultSelected": false,
+      "id": "acc-wifi-monitor",
+      "category": "accessory",
+      "name": "Wi-Fi Monitoring Dongle",
+      "brand": "Placeholder Power",
+      "model": "PP-WIFI",
+      "unitPrice": 35000,
+      "isActive": true,
+      "quantityBasis": "per-inverter",
+      "quantityPerBasis": 1,
+      "isOptional": true,
+      "defaultSelected": false,
       "description": "Illustrative price. Monitor your system's production and battery status from your phone.",
-      "specifications": [{ "label": "App", "value": "iOS & Android" }]
+      "specifications": [
+        {
+          "label": "App",
+          "value": "iOS & Android"
+        }
+      ]
     },
     {
-      "id": "acc-battery-rack", "category": "accessory", "name": "Battery Rack / Cabinet", "brand": "Placeholder Mount", "model": "PM-BR4",
-      "unitPrice": 75000, "isActive": true, "quantityBasis": "per-battery", "quantityPerBasis": 0.25, "isOptional": true, "defaultSelected": false,
+      "id": "acc-battery-rack",
+      "category": "accessory",
+      "name": "Battery Rack / Cabinet",
+      "brand": "Placeholder Mount",
+      "model": "PM-BR4",
+      "unitPrice": 75000,
+      "isActive": true,
+      "quantityBasis": "per-battery",
+      "quantityPerBasis": 0.25,
+      "isOptional": true,
+      "defaultSelected": false,
       "description": "Illustrative price. Lockable steel rack holding up to 4 batteries.",
-      "specifications": [{ "label": "Capacity", "value": "Up to 4 batteries" }]
+      "specifications": [
+        {
+          "label": "Capacity",
+          "value": "Up to 4 batteries"
+        }
+      ]
+    },
+    {
+      "id": "solar-panel-650w-anti-shade-bifacial-sol",
+      "category": "solar-panel",
+      "name": "650W Anti-shade Bifacial Solar Panel",
+      "brand": "TENE SOLAR",
+      "model": "TN-650-78.BG",
+      "unitPrice": 145000,
+      "isActive": true,
+      "description": "",
+      "specifications": [
+        {
+          "label": "Cell type",
+          "value": "N-type"
+        },
+        {
+          "label": "Efficiency",
+          "value": "23.0%"
+        },
+        {
+          "label": "Warranty",
+          "value": "30 years"
+        },
+        {
+          "label": "Dimension",
+          "value": "2465X1134X30mm"
+        },
+        {
+          "label": "PV Module classification",
+          "value": "Class II"
+        }
+      ],
+      "capacity": 650
+    },
+    {
+      "id": "inverter-16kw-deye-hybrid-inverter-48v",
+      "category": "inverter",
+      "name": "16kw Deye Hybrid Inverter (48V)",
+      "brand": "Deye Hybrid Inverter",
+      "model": "SUN-16K-SG05LP3-EU-SM2",
+      "unitPrice": 2600000,
+      "isActive": true,
+      "description": "",
+      "specifications": [
+        {
+          "label": "Parallel",
+          "value": "Yes - up to 10units"
+        }
+      ],
+      "capacity": 16000,
+      "supportedSystemTypes": [
+        "hybrid",
+        "off-grid",
+        "grid-tied"
+      ],
+      "systemVoltage": 48,
+      "surgeRatio": 2,
+      "hasBuiltInMppt": true,
+      "maxPvInputW": 32000,
+      "parallelCapable": true
+    },
+    {
+      "id": "inverter-6kw-inverter",
+      "category": "inverter",
+      "name": "6kw Inverter(48V)",
+      "brand": "Placeholder Power",
+      "model": "PP-HY6048",
+      "unitPrice": 450000,
+      "isActive": true,
+      "description": "",
+      "specifications": [
+        {
+          "label": "Output",
+          "value": "Hybrid, pure sine wave"
+        },
+        {
+          "label": "Built-in MPPT",
+          "value": "2 - (500V each)"
+        },
+        {
+          "label": "Parallel",
+          "value": "Yes - up to 6unit"
+        }
+      ],
+      "capacity": 6000,
+      "supportedSystemTypes": [
+        "hybrid",
+        "off-grid",
+        "grid-tied"
+      ],
+      "systemVoltage": 48,
+      "surgeRatio": 2,
+      "hasBuiltInMppt": true,
+      "maxPvInputW": 6000,
+      "parallelCapable": true
+    },
+    {
+      "id": "inverter-15kva-inverter-48v",
+      "category": "inverter",
+      "name": "15KVA Inverter(48V)",
+      "brand": "Placeholder Power",
+      "model": "PP-HY15048",
+      "unitPrice": 1200000,
+      "isActive": true,
+      "description": "",
+      "specifications": [],
+      "capacity": 15000,
+      "supportedSystemTypes": [
+        "hybrid",
+        "off-grid"
+      ],
+      "systemVoltage": 48,
+      "surgeRatio": 2,
+      "hasBuiltInMppt": true,
+      "maxPvInputW": 15000,
+      "parallelCapable": true
+    },
+    {
+      "id": "charge-controller-120a-mppt",
+      "category": "charge-controller",
+      "name": "120A MPPT Charge Controller",
+      "brand": "Placeholder Power",
+      "model": "PP-120048",
+      "unitPrice": 350000,
+      "isActive": true,
+      "description": "",
+      "specifications": [],
+      "capacity": 120,
+      "supportedVoltages": [
+        48
+      ]
+    },
+    {
+      "id": "charge-controller-30a-charge-controller",
+      "category": "charge-controller",
+      "name": "30A Charge Controller",
+      "brand": "Placeholder Power",
+      "model": "30/12V",
+      "unitPrice": 25000,
+      "isActive": true,
+      "description": "",
+      "specifications": [],
+      "capacity": 30,
+      "supportedVoltages": [
+        12,
+        24
+      ]
+    },
+    {
+      "id": "inverter-500w-inverter-12v",
+      "category": "inverter",
+      "name": "500W Inverter (12V)",
+      "brand": "Placeholder power",
+      "model": "PP-HY12V",
+      "unitPrice": 25000,
+      "isActive": true,
+      "description": "Input voltage 12v. Output voltage Rated power 500w .Efficiency .Durable metal housing provides advanced protection from drops and bumps. Integrated cooling fan helps reduce heat and prevents shortages. [Protections]\nOverload protection \nInput over voltage protection\n Over-temperature protection . \n",
+      "specifications": [],
+      "capacity": 500,
+      "supportedSystemTypes": [
+        "off-grid",
+        "grid-tied"
+      ],
+      "systemVoltage": 12,
+      "surgeRatio": 2,
+      "hasBuiltInMppt": false,
+      "maxPvInputW": 500,
+      "parallelCapable": false
+    },
+    {
+      "id": "solar-panel-180w-mono-solar-panel",
+      "category": "solar-panel",
+      "name": "180W Mono Solar Panel",
+      "brand": "Placeholder Brand A",
+      "model": "PA-180M",
+      "unitPrice": 45000,
+      "isActive": true,
+      "description": "High Output Power: The system maximum voltage\nBushbar Solar Cell: bushbar solar cell design adopts new technology to improve efficiency\nof the modules, also delivering a better aesthetic apperance.\n High Efficiency: Higher Module conversion efficiency\n \nLow-light Performance: Advanced glass and solar cell surface texturing allow for excellent performance in low-light environment.\n Severe Weather Resilience: Capability to withstand windload and rain load",
+      "specifications": [],
+      "capacity": 180
+    },
+    {
+      "id": "solar-panel-300w-mono-solar-panel",
+      "category": "solar-panel",
+      "name": "300W Mono Solar Panel",
+      "brand": "Placeholder Brand A",
+      "model": "PA-300M",
+      "unitPrice": 70000,
+      "isActive": true,
+      "description": "• Type: Monocrystalline or polycrystalline (60 to 96 cells)\n• Max Power Voltage (Vmp): ~32.6V\n• Max Power Current (Imp): ~9.19A – 10A\n• Dimensions: Roughly 1640 x 992 x 35 mm\n• Weight: About 17.8 kg – 18 kg",
+      "specifications": [],
+      "capacity": 300
+    },
+    {
+      "id": "solar-panel-200w-mono-solar-panel",
+      "category": "solar-panel",
+      "name": "200W Mono Solar Panel",
+      "brand": "Placeholder Brand A",
+      "model": "M200",
+      "unitPrice": 46000,
+      "isActive": true,
+      "description": "This very high efficiency waterproof 200w 12V monocrystalline solar panel is perfect for permanent outdoor use to provide free electricity for charging 12V batteries to power various applications such as in a camper van, motorhome, boat, shed, farm, as well as remote applications such as telecommunications or monitoring equipment. It can also be used to provide direct power supply for applications not sensitive to changes in input voltage / current (e.g. electric motors or pumps). The panel is f",
+      "specifications": [],
+      "capacity": 200
+    },
+    {
+      "id": "inverter-20kw-hybrid-inverter",
+      "category": "inverter",
+      "name": "20Kw Hybrid Inverter",
+      "brand": "",
+      "model": "",
+      "unitPrice": 3750000,
+      "isActive": true,
+      "description": "A 20kW hybrid inverter is a heavy-duty, three-phase power conversion system designed for large residences, commercial buildings, and industrial setups. Most units operate on a 48V low-voltage battery architecture or higher-voltage configurations, supporting massive charging/discharging currents (up to 350A) and parallel scaling of multiple unit",
+      "specifications": [
+        {
+          "label": "Number of Built-in MPPT",
+          "value": "3 "
+        }
+      ],
+      "capacity": 20000,
+      "supportedSystemTypes": [
+        "hybrid",
+        "off-grid"
+      ],
+      "systemVoltage": 48,
+      "surgeRatio": 2,
+      "hasBuiltInMppt": true,
+      "maxPvInputW": 2000,
+      "parallelCapable": true
+    },
+    {
+      "id": "battery-25kwh-lithium-battery-51-2v",
+      "category": "battery",
+      "name": "25kwh Lithium Battery (51.2V)",
+      "brand": "Placeholder Brand A",
+      "model": "PP-HY25048",
+      "unitPrice": 4000000,
+      "isActive": true,
+      "description": "• Energy Capacity: 25 kWh (48V / nominal 51.2V, 500Ah)\n• Chemistry: LiFePO4 (Lithium Iron Phosphate)\n• Depth of Discharge (DOD): ≥ 95%\n• Cycle Life: ≥ 6,000 cycles\n• Communication: RS485 and CAN ports with built-in Battery Management System (BMS) protection\n• Scalability: Can be connected in parallel for larger capacity requirements",
+      "specifications": [
+        {
+          "label": "parallel",
+          "value": "yes"
+        },
+        {
+          "label": "BMS Communication",
+          "value": "Yes"
+        }
+      ],
+      "capacity": 25.6,
+      "chemistry": "lithium",
+      "systemVoltage": 48
     }
   ],
   "pricing": {
     "markupPercent": 0,
-    "installation": { "label": "Installation & commissioning", "baseFee": 150000, "perKwpFee": 25000, "isActive": true },
-    "delivery": { "label": "Delivery & logistics", "fee": 50000, "isActive": true },
+    "installation": {
+      "label": "Installation & commissioning",
+      "baseFee": 150000,
+      "perKwpFee": 25000,
+      "isActive": true
+    },
+    "delivery": {
+      "label": "Delivery & logistics",
+      "fee": 50000,
+      "isActive": true
+    },
     "additionalCharges": [
-      { "id": "site-survey", "name": "Site survey & load assessment", "type": "fixed", "amount": 25000, "isActive": true }
+      {
+        "id": "site-survey",
+        "name": "Site survey & load assessment",
+        "type": "fixed",
+        "amount": 25000,
+        "isActive": true
+      }
     ],
     "optionalServices": [
-      { "id": "maintenance-1yr", "name": "1-year maintenance plan", "description": "Quarterly inspection, panel cleaning and system health checks.", "price": 120000, "isActive": true },
-      { "id": "extended-warranty", "name": "Extended workmanship warranty (+2 years)", "description": "Extends the installation workmanship warranty by two years.", "price": 90000, "isActive": true },
-      { "id": "remote-monitoring-setup", "name": "Remote monitoring setup & training", "description": "Configuration of monitoring app and a walkthrough of your system.", "price": 20000, "isActive": true }
+      {
+        "id": "maintenance-1yr",
+        "name": "1-year maintenance plan",
+        "description": "Quarterly inspection, panel cleaning and system health checks.",
+        "price": 120000,
+        "isActive": true
+      },
+      {
+        "id": "extended-warranty",
+        "name": "Extended workmanship warranty (+2 years)",
+        "description": "Extends the installation workmanship warranty by two years.",
+        "price": 90000,
+        "isActive": true
+      },
+      {
+        "id": "remote-monitoring-setup",
+        "name": "Remote monitoring setup & training",
+        "description": "Configuration of monitoring app and a walkthrough of your system.",
+        "price": 20000,
+        "isActive": true
+      }
     ],
     "discounts": [
-      { "id": "promo-example", "label": "Promotional discount (example – inactive)", "type": "percent", "value": 5, "minSubtotal": 3000000, "isActive": false }
+      {
+        "id": "promo-example",
+        "label": "Promotional discount (example – inactive)",
+        "type": "percent",
+        "value": 5,
+        "minSubtotal": 3000000,
+        "isActive": false
+      }
     ],
-    "tax": { "label": "VAT", "ratePercent": 7.5, "isActive": true }
+    "tax": {
+      "label": "VAT",
+      "ratePercent": 7.5,
+      "isActive": true
+    }
   },
   "calculator": {
     "inverterEfficiency": 0.9,
     "batteryEfficiency": 0.95,
-    "depthOfDischarge": { "lithium": 0.9, "lead-acid": 0.5, "gel": 0.6 },
+    "depthOfDischarge": {
+      "lithium": 0.9,
+      "lead-acid": 0.5,
+      "gel": 0.6
+    },
     "peakSunHours": 4.5,
     "systemDeratingFactor": 0.75,
     "inverterSafetyMargin": 0.25,
