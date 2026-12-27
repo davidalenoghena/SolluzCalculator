@@ -3,7 +3,7 @@
     "version": 1,
     "revision": "2026-11-04",
     "label": "Initial default configuration – ILLUSTRATIVE placeholder products and prices. Replace with verified Solluz Synergy data before going live.",
-    "exportedAt": "2026-12-24T07:49:15.814Z"
+    "exportedAt": "2026-12-26T09:16:40.470Z"
   },
   "currency": "NGN",
   "company": {
@@ -12,7 +12,7 @@
     "email": "solluzsynergy@gmail.com",
     "phone": "+234 8107295122, +234 8107986162",
     "whatsapp": "234 8107295122",
-    "address": "Opposite new Tunga primaMinna, Niger state, Crescent, Lekki Phase 1, Lagos, Nigeria",
+    "address": "Opposite new Tunga Primary, Minna, Niger state. Nigeria",
     "businessHours": "Mon – Fri: 8:00am – 6:00pm · Sat: 9:00am – 2:00pm",
     "social": {
       "facebook": "https://facebook.com/",
@@ -29,12 +29,12 @@
     },
     "intro": {
       "title": "Engineering energy independence",
-      "body": "[Placeholder] Solluz Synergy is a solar energy solutions company helping households, offices and industries move away from unreliable grid supply and costly generators. From the first load assessment to commissioning and after-sales support, our team delivers systems sized correctly for how you actually use power."
+      "body": "Solluz Synergy is a solar energy solutions company helping households, offices and industries move away from unreliable grid supply and costly generators. From the first load assessment to commissioning and after-sales support, our team delivers systems sized correctly for how you actually use power."
     },
     "about": {
-      "overview": "[Placeholder company overview] Solluz Synergy provides end-to-end solar energy solutions – consultation, system design, supply, installation and maintenance – for residential, commercial and industrial clients. We combine quality components with careful engineering so every system performs reliably in Nigerian conditions.",
-      "mission": "[Placeholder] To make clean, dependable and affordable power accessible to every home and business we serve.",
-      "vision": "[Placeholder] To be Nigeria's most trusted partner for renewable energy and energy independence.",
+      "overview": "Solluz Synergy provides end-to-end solar energy solutions – consultation, system design, supply, installation and maintenance – for residential, commercial and industrial clients. We combine quality components with careful engineering so every system performs reliably in Nigerian conditions.",
+      "mission": "To make clean, dependable and affordable power accessible to every home and business we serve.",
+      "vision": "To be Nigeria's most trusted partner for renewable energy and energy independence.",
       "values": [
         {
           "title": "Integrity",
@@ -150,44 +150,80 @@
     ],
     "projects": [
       {
-        "id": "project-lekki-residence",
-        "title": "[Sample] 5 kVA Hybrid Home System",
-        "description": "Hybrid solar system for a family home powering lighting, fans, refrigerator, TVs and a 1HP air conditioner with overnight backup.",
-        "location": "Lekki, Lagos",
+        "id": "project-3",
+        "title": "5kva Inverter with 17.5Kwh Battery Backup",
+        "description": "Hybrid solar system for Resident.",
+        "location": "Ogun state",
         "category": "Residential",
         "images": [
           "/images/projects/residential.svg"
         ],
-        "completionDate": "2026-03-15",
-        "systemSize": "5 kVA · 10 kWh lithium · 4.4 kWp"
+        "completionDate": "2025-07-24",
+        "systemSize": "5Kva. 17.5kwh. 6.6kwp"
+      },
+      {
+        "id": "project-2",
+        "title": "7.5kva Inverter with 17.5Kwh Backup",
+        "description": "",
+        "location": "Abuja",
+        "category": "Office",
+        "images": [
+          "/images/projects/residential.svg"
+        ],
+        "completionDate": "2026-12-26",
+        "systemSize": "7.5kva. 17.5Kwh. 6KWP"
+      },
+      {
+        "id": "project",
+        "title": "4Kva Hybrid Inverter with 5.5Kwh Backup",
+        "description": "",
+        "location": "Ibadan",
+        "category": "Residential",
+        "images": [
+          "/images/projects/residential.svg"
+        ],
+        "completionDate": "2026-12-26",
+        "systemSize": "4kva. 5.5kwh. 3Kwp"
+      },
+      {
+        "id": "project-lekki-residence",
+        "title": " 12 kVA Hybrid Home System With 16Kwh backup",
+        "description": "Hybrid solar system for an Office powering lighting, fans, refrigerator, TVs and air conditioner with overnight backup.",
+        "location": "Minna, Niger State",
+        "category": "Office",
+        "images": [
+          "/images/projects/residential.svg"
+        ],
+        "completionDate": "2026-10-16",
+        "systemSize": "12 kVA · 16 kWh lithium · 6.5 kWp"
       },
       {
         "id": "project-abuja-office",
-        "title": "[Sample] 10 kVA Office Backup",
-        "description": "Solar and storage system for a 25-person office, eliminating daily generator use during working hours.",
-        "location": "Wuse II, Abuja",
+        "title": "36kva Inverter system with 48kwh Backup",
+        "description": "Solar and storage system for a Commercial use eliminating daily generator use during working hours.",
+        "location": "Abuja",
         "category": "Commercial",
         "images": [
           "/images/projects/commercial.svg"
         ],
-        "completionDate": "2026-01-28",
-        "systemSize": "10 kVA · 20 kWh lithium · 8.8 kWp"
+        "completionDate": "2026-07-28",
+        "systemSize": "36 kVA · 48 kWh lithium Battery"
       },
       {
         "id": "project-ibadan-factory",
-        "title": "[Sample] 40 kVA Agro-Processing Plant",
-        "description": "Ground-mounted PV array with parallel inverters supporting milling and cold-room equipment.",
-        "location": "Ibadan, Oyo",
-        "category": "Industrial",
+        "title": "6kw Hybrid Inverter with 5kwh Battery Backup",
+        "description": "Hybrid solar system for powering home lighting, fans, refrigerator, and TVs with overnight backup",
+        "location": "Ondo State",
+        "category": "Residential",
         "images": [
           "/images/projects/industrial.svg"
         ],
-        "completionDate": "2025-11-10",
-        "systemSize": "40 kVA · 60 kWh lithium · 33 kWp"
+        "completionDate": "2024-12-10",
+        "systemSize": "6kw · 5 kWh lithium · 5.83kWp"
       },
       {
         "id": "project-ph-clinic",
-        "title": "[Sample] Clinic Cold-Chain System",
+        "title": "Cold-room system: 10kva Inverter system with 16kwh Backup",
         "description": "Reliable power for vaccine refrigeration, lighting and diagnostic equipment at a community clinic.",
         "location": "Port Harcourt, Rivers",
         "category": "Commercial",
@@ -195,27 +231,51 @@
           "/images/projects/commercial.svg"
         ],
         "completionDate": "2025-09-02",
-        "systemSize": "5 kVA · 15 kWh lithium · 5.5 kWp"
+        "systemSize": "10 kVA · 16 kWh lithium · 5.8 kWp"
       }
     ],
     "testimonials": [
       {
         "id": "t1",
-        "name": "[Sample] Adaeze O.",
-        "location": "Lagos",
+        "name": "Mrs Ruth Chukwunoye. A",
+        "location": "Ore, Ondo State",
         "quote": "Our generator now sits idle. The team explained everything clearly and the installation was very neat."
       },
       {
         "id": "t2",
-        "name": "[Sample] Ibrahim M.",
+        "name": "Mike O.",
         "location": "Abuja",
         "quote": "The estimate matched the final quote closely and the system has run our office for months without issues."
       },
       {
         "id": "t3",
-        "name": "[Sample] Tunde A.",
+        "name": "Mrs Eze Olusola A.",
         "location": "Ibadan",
         "quote": "Professional from survey to commissioning. Their maintenance visits keep everything running perfectly."
+      },
+      {
+        "id": "testimonial",
+        "name": "Mrs Omunawa. S",
+        "location": "ORE",
+        "quote": "The Team did an excellent job with our Solar installation at our office. The team delivered a neat and efficient system and has remained readily accessible for maintenance and technical support."
+      },
+      {
+        "id": "testimonial-2",
+        "name": "Mr Okoye",
+        "location": "Kaduna",
+        "quote": "From installation to after-sales support, the experience has been excellent."
+      },
+      {
+        "id": "testimonial-3",
+        "name": "Mr Akinlade",
+        "location": "Portharcourt ",
+        "quote": "The solar installation was executed to our satisfaction."
+      },
+      {
+        "id": "testimonial-4",
+        "name": "Mr Sankar ",
+        "location": "Minna",
+        "quote": "Installation was carried out professionally, and the quality of materials used"
       }
     ]
   },
