@@ -3,7 +3,7 @@
     "version": 1,
     "revision": "2026-11-04",
     "label": "Initial default configuration – ILLUSTRATIVE placeholder products and prices. Replace with verified Solluz Synergy data before going live.",
-    "exportedAt": "2026-12-26T09:16:40.470Z"
+    "exportedAt": "2026-12-29T15:39:05.756Z"
   },
   "currency": "NGN",
   "company": {
@@ -156,7 +156,7 @@
         "location": "Ogun state",
         "category": "Residential",
         "images": [
-          "/images/projects/residential.svg"
+          "https://i.imgur.com/XIYGHB7.jpeg"
         ],
         "completionDate": "2025-07-24",
         "systemSize": "5Kva. 17.5kwh. 6.6kwp"
@@ -168,7 +168,7 @@
         "location": "Abuja",
         "category": "Office",
         "images": [
-          "/images/projects/residential.svg"
+          "https://i.imgur.com/27aAWbL.jpeg"
         ],
         "completionDate": "2026-12-26",
         "systemSize": "7.5kva. 17.5Kwh. 6KWP"
@@ -180,7 +180,7 @@
         "location": "Ibadan",
         "category": "Residential",
         "images": [
-          "/images/projects/residential.svg"
+          "https://i.imgur.com/1yaO3MU.jpeg"
         ],
         "completionDate": "2026-12-26",
         "systemSize": "4kva. 5.5kwh. 3Kwp"
@@ -192,7 +192,7 @@
         "location": "Minna, Niger State",
         "category": "Office",
         "images": [
-          "/images/projects/residential.svg"
+          "https://i.imgur.com/yinLFj9.jpeg"
         ],
         "completionDate": "2026-10-16",
         "systemSize": "12 kVA · 16 kWh lithium · 6.5 kWp"
@@ -204,7 +204,7 @@
         "location": "Abuja",
         "category": "Commercial",
         "images": [
-          "/images/projects/commercial.svg"
+          "https://i.imgur.com/MmXunEN.jpeg"
         ],
         "completionDate": "2026-07-28",
         "systemSize": "36 kVA · 48 kWh lithium Battery"
@@ -216,7 +216,7 @@
         "location": "Ondo State",
         "category": "Residential",
         "images": [
-          "/images/projects/industrial.svg"
+          "https://i.imgur.com/52yctqp.jpeg"
         ],
         "completionDate": "2024-12-10",
         "systemSize": "6kw · 5 kWh lithium · 5.83kWp"
@@ -228,7 +228,7 @@
         "location": "Port Harcourt, Rivers",
         "category": "Commercial",
         "images": [
-          "/images/projects/commercial.svg"
+          "https://i.imgur.com/gYUhFtb.jpeg"
         ],
         "completionDate": "2025-09-02",
         "systemSize": "10 kVA · 16 kWh lithium · 5.8 kWp"
