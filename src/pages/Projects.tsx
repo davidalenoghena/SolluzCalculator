@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { Calendar, MapPin, X, Zap } from 'lucide-react';
 import { ProjectCard } from '../components/ProjectCard';
 import { Modal } from '../components/ui/Modal';
@@ -60,8 +61,9 @@ export default function Projects() {
       <Modal
         open={!!open}
         onClose={() => {
-          setLightbox(false);
-          setOpen(null);
+          // Escape closes the full image first, then the project.
+          if (lightbox) setLightbox(false);
+          else setOpen(null);
         }}
         title={open?.title ?? ''}
         size="lg"
@@ -73,10 +75,10 @@ export default function Projects() {
                 <button
                   type="button"
                   onClick={() => setLightbox(true)}
-                  className="group relative block w-full cursor-zoom-in overflow-hidden rounded-xl"
+                  className="group relative block w-full cursor-zoom-in overflow-hidden rounded-xl bg-slate-100"
                   aria-label="View full image"
                 >
-                  <img src={assetUrl(open.images[imgIdx] ?? open.images[0])} alt={open.title} className="aspect-[16/10] w-full object-cover transition group-hover:opacity-90" />
+                  <img src={assetUrl(open.images[imgIdx] ?? open.images[0])} alt={open.title} className="max-h-[60vh] w-full object-contain transition group-hover:opacity-90" />
                 </button>
                 {open.images.length > 1 && (
                   <div className="mt-3 flex gap-2 overflow-x-auto">
@@ -110,12 +112,14 @@ export default function Projects() {
         )}
       </Modal>
 
-      {lightbox && open && open.images.length > 0 && (
+      {/* Portaled and stacked above the modal, which is itself portaled to <body>. */}
+      {lightbox && open && open.images.length > 0 && createPortal(
         <div
-          className="fixed inset-0 z-[60] flex items-center justify-center bg-black/90 p-4"
+          className="fixed inset-0 z-[70] flex items-center justify-center bg-black/90 p-4"
           onClick={() => setLightbox(false)}
           role="dialog"
           aria-modal="true"
+          aria-label={open.title}
         >
           <img
             src={assetUrl(open.images[imgIdx] ?? open.images[0])}
@@ -130,7 +134,8 @@ export default function Projects() {
           >
             <X className="h-6 w-6" />
           </button>
-        </div>
+        </div>,
+        document.body,
       )}
     </>
   );

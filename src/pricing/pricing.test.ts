@@ -35,9 +35,9 @@ describe('currency formatting', () => {
 describe('pricing engine', () => {
   it('loads default prices from the configuration', () => {
     const b = calculatePrice({ items: items([[panel, 8]]), pvKwp: 4, optionalServiceIds: [] }, basePricing());
-    expect(b.equipmentLines[0].unitPrice).toBe(135000);
-    expect(b.equipmentSubtotal).toBe(1_080_000);
-    expect(b.total).toBe(1_080_000);
+    expect(b.equipmentLines[0].unitPrice).toBe(115000);
+    expect(b.equipmentSubtotal).toBe(920_000);
+    expect(b.total).toBe(920_000);
   });
 
   it('uses updated equipment prices', () => {
@@ -49,11 +49,11 @@ describe('pricing engine', () => {
   it('updates totals when the equipment selection changes', () => {
     const a = calculatePrice({ items: items([[panel, 8], [inverter, 1]]), pvKwp: 4, optionalServiceIds: [] }, basePricing());
     const b = calculatePrice({ items: items([[panel, 10], [inverter, 1]]), pvKwp: 5, optionalServiceIds: [] }, basePricing());
-    expect(b.total - a.total).toBe(2 * 135000);
+    expect(b.total - a.total).toBe(2 * 115000);
   });
 
   it('applies markup to unit prices', () => {
-    expect(customerUnitPrice(panel, { markupPercent: 10 })).toBe(148500);
+    expect(customerUnitPrice(panel, { markupPercent: 10 })).toBe(126500);
   });
 
   it('applies installation, delivery and additional charges', () => {
@@ -67,14 +67,14 @@ describe('pricing engine', () => {
       ],
     });
     const b = calculatePrice({ items: items([[panel, 8]]), pvKwp: 4, optionalServiceIds: [] }, p);
-    expect(b.serviceLines.map((l) => l.subtotal)).toEqual([180000, 50000, 25000, 21600]);
-    expect(b.total).toBe(1_080_000 + 180000 + 50000 + 25000 + 21600);
+    expect(b.serviceLines.map((l) => l.subtotal)).toEqual([180000, 50000, 25000, 18400]);
+    expect(b.total).toBe(920_000 + 180000 + 50000 + 25000 + 18400);
   });
 
   it('applies optional services only when selected', () => {
     const p = basePricing({ optionalServices: [{ id: 'm', name: 'Maintenance', description: '', price: 120000, isActive: true }] });
-    expect(calculatePrice({ items: items([[panel, 1]]), pvKwp: 0.5, optionalServiceIds: [] }, p).total).toBe(135000);
-    expect(calculatePrice({ items: items([[panel, 1]]), pvKwp: 0.5, optionalServiceIds: ['m'] }, p).total).toBe(255000);
+    expect(calculatePrice({ items: items([[panel, 1]]), pvKwp: 0.5, optionalServiceIds: [] }, p).total).toBe(115000);
+    expect(calculatePrice({ items: items([[panel, 1]]), pvKwp: 0.5, optionalServiceIds: ['m'] }, p).total).toBe(235000);
   });
 
   it('applies discounts (respecting minimum subtotal) and then tax', () => {
@@ -87,10 +87,10 @@ describe('pricing engine', () => {
       tax: { label: 'VAT', ratePercent: 7.5, isActive: true },
     });
     const b = calculatePrice({ items: items([[panel, 8]]), pvKwp: 4, optionalServiceIds: [] }, p);
-    expect(b.discountLines.map((d) => d.amount)).toEqual([108000, 5000]);
-    expect(b.discountTotal).toBe(113000);
-    expect(b.taxLine?.amount).toBe(Math.round((1_080_000 - 113000) * 0.075));
-    expect(b.total).toBe(1_080_000 - 113000 + b.taxLine!.amount);
+    expect(b.discountLines.map((d) => d.amount)).toEqual([92000, 5000]);
+    expect(b.discountTotal).toBe(97000);
+    expect(b.taxLine?.amount).toBe(Math.round((920_000 - 97000) * 0.075));
+    expect(b.total).toBe(920_000 - 97000 + b.taxLine!.amount);
   });
 
   it('never discounts below zero', () => {
