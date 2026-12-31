@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Calendar, MapPin, Zap } from 'lucide-react';
+import { Calendar, MapPin, X, Zap } from 'lucide-react';
 import { ProjectCard } from '../components/ProjectCard';
 import { Modal } from '../components/ui/Modal';
 import { Container, PageHeader } from '../components/ui/Section';
@@ -14,6 +14,7 @@ export default function Projects() {
   const [filter, setFilter] = useState('All');
   const [open, setOpen] = useState<Project | null>(null);
   const [imgIdx, setImgIdx] = useState(0);
+  const [lightbox, setLightbox] = useState(false);
   const shown = filter === 'All' ? projects : projects.filter((p) => p.category === filter);
 
   return (
@@ -56,12 +57,27 @@ export default function Projects() {
         )}
       </Container>
 
-      <Modal open={!!open} onClose={() => setOpen(null)} title={open?.title ?? ''} size="lg">
+      <Modal
+        open={!!open}
+        onClose={() => {
+          setLightbox(false);
+          setOpen(null);
+        }}
+        title={open?.title ?? ''}
+        size="lg"
+      >
         {open && (
           <div>
             {open.images.length > 0 && (
               <>
-                <img src={assetUrl(open.images[imgIdx] ?? open.images[0])} alt={open.title} className="aspect-[16/10] w-full rounded-xl object-cover" />
+                <button
+                  type="button"
+                  onClick={() => setLightbox(true)}
+                  className="group relative block w-full cursor-zoom-in overflow-hidden rounded-xl"
+                  aria-label="View full image"
+                >
+                  <img src={assetUrl(open.images[imgIdx] ?? open.images[0])} alt={open.title} className="aspect-[16/10] w-full object-cover transition group-hover:opacity-90" />
+                </button>
                 {open.images.length > 1 && (
                   <div className="mt-3 flex gap-2 overflow-x-auto">
                     {open.images.map((src, i) => (
@@ -93,6 +109,29 @@ export default function Projects() {
           </div>
         )}
       </Modal>
+
+      {lightbox && open && open.images.length > 0 && (
+        <div
+          className="fixed inset-0 z-[60] flex items-center justify-center bg-black/90 p-4"
+          onClick={() => setLightbox(false)}
+          role="dialog"
+          aria-modal="true"
+        >
+          <img
+            src={assetUrl(open.images[imgIdx] ?? open.images[0])}
+            alt={open.title}
+            className="max-h-full max-w-full rounded-lg object-contain"
+          />
+          <button
+            type="button"
+            onClick={() => setLightbox(false)}
+            className="absolute right-4 top-4 rounded-full bg-white/10 p-2 text-white transition hover:bg-white/20"
+            aria-label="Close full image"
+          >
+            <X className="h-6 w-6" />
+          </button>
+        </div>
+      )}
     </>
   );
 }
